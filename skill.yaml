@@ -1,0 +1,5 @@
+name: "douyin_account_ops"
+title: "抖音账号代运营"
+description: "Operate the user's own Douyin account through the browser: read creator analytics, draft and send approved private-message and comment replies, and prepare posts for approval. Use when the user asks to check Douyin data, reply to Douyin messages, or manage their Douyin account."
+category: "Work and knowledge"
+include_in_prompt: true
