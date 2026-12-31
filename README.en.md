@@ -30,7 +30,9 @@ If you are new to agents and have decided to install this skill, congratulations
 
 ## A word from the author
 
-Happy New Year. In 2027, a year of AI-driven cybersecurity risks and a steadily declining economy, just stay alive somehow.
+First of all, Happy New Year. In the coming 2027, AI-driven cybersecurity risks will sweep the globe: while striking at traditional financial security, they may also accelerate the growth of China's cybersecurity industry. China's continued economic downturn may already be unavoidable, and it will drag other economies down with it. Geopolitical friction will keep heating up; in the age of AI, deglobalization will move even faster, and the wealth gap will keep widening.
+
+Faced with all of this, my agents and I will become ever more "human-like." And to everyone else: don't die. Just stay alive somehow.
 
 ---
 
